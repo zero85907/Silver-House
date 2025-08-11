@@ -1,0 +1,138 @@
+@media screen and (max-width: 1140px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+@media screen and (max-width: 1090px) {
+    .info-right {
+        padding: 50px 24px 142px 40px;
+    }
+}
+
+@media screen and (max-width: 1060px) {
+    .info-right {
+        padding: 50px 24px 122px 40px;
+    }
+}
+
+@media screen and (max-width: 1040px) {
+    .info-right {
+        padding: 50px 24px 98px 40px;
+    }
+}
+
+@media screen and (max-width: 1012px) {
+    .info-right {
+        padding: 50px 24px 74px 40px;
+    }
+}
+
+@media screen and (max-width: 1004px) {
+    .info-right {
+        padding: 50px 24px 54px 40px;
+    }
+}
+
+@media screen and (max-width: 990px) {
+    .info-right {
+        padding: 50px 24px 30px 40px;
+    }
+
+    .info-left p {
+        text-align: left;
+        word-break: break-all;
+    }
+
+    .info-right p {
+        text-align: left;
+        word-break: break-all;
+    }
+}
+
+@media screen and (max-width: 982px) {
+    .info-right {
+        padding: 50px 24px 10px 40px;
+    }
+}
+@media screen and (max-width: 972px) {
+    .info-right {
+        padding: 50px 24px 10px 40px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        padding: 20px 0;
+    }
+
+    .header__nav-list {
+        align-items: center;
+        padding: 30px 0 0;
+        gap: 20px;
+    }
+
+    .header__logo img {
+        max-width: 100px;
+    }
+
+    .info-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .info-left,
+    .info-right {
+        padding: 20px 20px;
+        width: 100%;
+    }
+
+    .banner__nav img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .footer-inner {
+        text-align: center;
+        padding: 20px 0;
+        gap: 30px;
+    }
+
+    .footer-right {
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-right-a {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 708px) {
+    .header__nav-list {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+@media screen and (max-width: 602px) {
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 0;
+        gap: 30px;
+    }
+}
+@media screen and (max-width: 482px) {
+    .info__title {
+        text-align: center;
+    }
+
+    .info-right h3 {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .info-right p {
+        text-align: center;
+    }
+}

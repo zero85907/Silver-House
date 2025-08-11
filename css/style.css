@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  min-width: 320px;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.header {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.header__logo img {
+  max-width: 120px;
+  width: 100%;
+}
+
+.header__nav-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 79px 0 0;
+}
+
+.header__nav-link {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  color: #8C8A8A;
+}
+
+.banner__nav img {
+  max-width: 1110px;
+  width: 100%;
+}
+
+.info {
+  padding: 30px 0;
+}
+
+.info-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.info-left {
+  background: #F0F0F0;
+  padding: 50px 95px 51px 40px;
+  color: #808080;
+  max-width: 730px;
+  width: 100%;
+}
+
+.info-left p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.info__title {
+  font-weight: 700;
+  font-size: 20px;
+  color: #4581B7;
+  padding: 0 0 25px;
+}
+
+.info-right {
+  max-width: 350px;
+  width: 100%;
+  background: #F0F0F0;
+  color: #808080;
+  padding: 50px 24px 162px 40px;
+}
+
+.info-right p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  margin-bottom: 40px;
+}
+
+.info-right h3 {
+  font-weight: 700;
+  font-size: 20px;
+  color: #4581B7;
+  margin: 0 0 25px;
+}
+
+.info-right a {
+  color: #808080;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px 15px 40px;
+  background: #F0F0F0;
+}
+
+.footer-logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  color: #808080;
+  gap: 10px;
+}
+
+.footer-right-p {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.footer-right-a {
+  font-weight: 700;
+  font-size: 25px;
+  color: #808080;
+}
